@@ -1,0 +1,343 @@
+# Team domain first-season last-season (defaults 2021 2026)
+# SEC
+Alabama rolltide.com
+Arkansas arkansasrazorbacks.com
+Auburn auburntigers.com
+Florida floridagators.com
+Georgia georgiadogs.com
+Kentucky ukathletics.com
+LSU lsusports.net
+Mississippi-State hailstate.com
+Missouri mutigers.com
+Oklahoma soonersports.com
+Ole-Miss olemisssports.com
+South-Carolina gamecocksonline.com
+Tennessee utsports.com
+Texas texaslonghorns.com
+Texas-A&M 12thman.com
+# ACC
+Boston-College bceagles.com
+California calbears.com
+Clemson clemsontigers.com
+Duke goduke.com
+Florida-State seminoles.com
+Georgia-Tech ramblinwreck.com
+Louisville gocards.com
+North-Carolina goheels.com
+NC-State gopack.com
+Notre-Dame fightingirish.com
+Pittsburgh pittsburghpanthers.com
+Stanford gostanford.com
+Syracuse cuse.com
+Virginia virginiasports.com
+Virginia-Tech hokiesports.com
+# Big Ten
+Illinois fightingillini.com
+Indiana iuhoosiers.com
+Iowa hawkeyesports.com
+Maryland umterps.com
+Michigan mgoblue.com
+Michigan-State msuspartans.com
+Minnesota gophersports.com
+Nebraska huskers.com
+Northwestern nusports.com
+Ohio-State ohiostatebuckeyes.com
+Oregon goducks.com
+Penn-State gopsusports.com
+Purdue purduesports.com
+Rutgers scarletknights.com
+UCLA uclabruins.com
+Washington gohuskies.com
+Wisconsin uwbadgers.com
+# Big 12
+Arizona arizonawildcats.com
+Arizona-State thesundevils.com
+Baylor baylorbears.com
+BYU byucougars.com
+Houston uhcougars.com
+Iowa-State cyclones.com
+Kansas kuathletics.com
+Oklahoma-State okstate.com
+Texas-Tech texastech.com
+UCF ucfknights.com
+Utah utahutes.com
+# American
+Charlotte charlotte49ers.com
+East-Carolina ecupirates.com
+FAU fausports.com
+Memphis gotigersgo.com
+North-Texas meangreensports.com
+South-Florida gousfbulls.com
+Tulsa tulsahurricane.com
+UAB uabsports.com
+UTSA goutsa.com
+Wichita-State goshockers.com
+# Big East
+Butler butlersports.com
+UConn uconnhuskies.com
+Creighton gocreighton.com
+DePaul depaulbluedemons.com
+Georgetown guhoyas.com
+Providence friars.com
+Seton-Hall shupirates.com
+St.-John's redstormsports.com
+Villanova villanova.com
+# Atlantic 10
+Dayton daytonflyers.com
+Fordham fordhamsports.com
+George-Mason gomason.com
+George-Washington gwsports.com
+La-Salle goexplorers.com 2021 2021
+Loyola-Chicago loyolaramblers.com
+Rhode-Island gorhody.com
+Saint-Joseph's sjuhawks.com
+Saint-Louis slubillikens.com
+St.-Bonaventure gobonnies.com
+# America East
+Albany ualbanysports.com
+Binghamton bubearcats.com
+Bryant bryantbulldogs.com
+Hartford hartfordhawks.com 2021 2023
+Maine goblackbears.com
+UMass-Lowell goriverhawks.com
+UMBC umbcretrievers.com
+# ASUN
+Austin-Peay letsgopeay.com
+Bellarmine athletics.bellarmine.edu
+Central-Arkansas ucasports.com
+Eastern-Kentucky ekusports.com
+FGCU fgcuathletics.com
+Jacksonville judolphins.com
+Lipscomb lipscombsports.com
+North-Alabama roarlions.com
+North-Florida unfospreys.com
+Queens queensathletics.com 2023
+Stetson gohatters.com
+West-Georgia uwgathletics.com 2025
+# Big Sky
+Idaho-State isubengals.com
+Montana gogriz.com
+Northern-Colorado uncbears.com
+Portland-State goviks.com
+Sacramento-State hornetsports.com
+Southern-Utah suutbirds.com
+Weber-State weberstatesports.com
+# Big South
+Charleston-Southern csusports.com
+Gardner-Webb gwusports.com
+Hampton hamptonpirates.com
+Longwood longwoodlancers.com
+Presbyterian gobluehose.com
+Radford radfordathletics.com
+USC-Upstate upstatespartans.com
+Winthrop winthropeagles.com
+# Big West
+Cal-Poly gopoly.com
+Cal-State-Bakersfield gorunners.com
+Cal-State-Fullerton fullertontitans.com
+CSUN gomatadors.com
+Hawaii hawaiiathletics.com
+Long-Beach-State longbeachstate.com
+UC-Davis ucdavisaggies.com
+UC-Riverside gohighlanders.com
+UC-San-Diego ucsdtritons.com
+UC-Santa-Barbara ucsbgauchos.com
+# CAA
+Campbell gocamels.com
+Charleston cofcsports.com
+Drexel drexeldragons.com
+Elon elonphoenix.com
+Hofstra gohofstra.com
+Monmouth monmouthhawks.com
+North-Carolina-A&T ncataggies.com
+Stony-Brook stonybrookathletics.com
+Towson towsontigers.com
+UNCW uncwsports.com
+# CUSA
+Delaware bluehens.com
+FIU fiusports.com
+Jacksonville-State jaxstatesports.com
+Kennesaw-State ksuowls.com
+Liberty libertyflames.com
+Louisiana-Tech latechsports.com
+Middle-Tennessee goblueraiders.com
+Missouri-State missouristatebears.com
+New-Mexico-State nmstatesports.com
+Sam-Houston gobearkats.com
+UTEP utepminers.com
+Western-Kentucky wkusports.com
+# Horizon
+Cleveland-State csuvikings.com
+Detroit-Mercy detroittitans.com
+Green-Bay greenbayphoenix.com
+IU-Indianapolis iuindyjags.com
+Northern-Kentucky nkunorse.com
+Oakland goldengrizzlies.com
+Purdue-Fort-Wayne gomastodons.com
+Robert-Morris rmucolonials.com
+Youngstown-State ysusports.com
+# Ivy
+Brown brownbears.com 2022
+Columbia gocolumbialions.com 2022
+Cornell cornellbigred.com 2022
+Dartmouth dartmouthsports.com 2022
+Harvard gocrimson.com 2022
+Penn pennathletics.com 2022
+Princeton goprincetontigers.com 2022
+Yale yalebulldogs.com 2022
+# MAAC
+Canisius gogriffs.com
+Fairfield fairfieldstags.com
+Iona ionagaels.com
+Manhattan gojaspers.com
+Marist goredfoxes.com
+Merrimack merrimackathletics.com
+Mount-St.-Mary's mountathletics.com
+Niagara purpleeagles.com
+Quinnipiac gobobcats.com
+Rider gobroncs.com
+Sacred-Heart sacredheartpioneers.com
+Saint-Peter's saintpeterspeacocks.com
+Siena sienasaints.com
+# MAC
+Akron gozips.com
+Ball-State ballstatesports.com
+Bowling-Green bgsufalcons.com
+Buffalo ubbulls.com
+Central-Michigan cmuchippewas.com
+Kent-State kentstatesports.com
+Miami-Ohio miamiredhawks.com
+Northern-Illinois niuhuskies.com
+Ohio ohiobobcats.com
+Toledo utrockets.com
+UMass umassathletics.com
+Western-Michigan wmubroncos.com
+# MEAC
+Coppin-State coppinstatesports.com
+Delaware-State dsuhornets.com
+Howard hubison.com
+Maryland-Eastern-Shore umeshawksports.com
+Morgan-State morganstatebears.com
+Norfolk-State nsuspartans.com
+North-Carolina-Central nccueaglepride.com
+South-Carolina-State scsuathletics.com
+# MVC
+Belmont belmontbruins.com
+Bradley bradleybraves.com
+Drake godrakebulldogs.com
+Evansville gopurpleaces.com
+Illinois-State goredbirds.com
+Indiana-State gosycamores.com
+Murray-State goracers.com
+Northern-Iowa unipanthers.com
+Southern-Illinois siusalukis.com
+UIC uicflames.com
+Valparaiso valpoathletics.com
+# Mountain West
+Boise-State broncosports.com
+Colorado-State csurams.com
+Fresno-State gobulldogs.com
+Grand-Canyon gculopes.com
+Nevada nevadawolfpack.com
+New-Mexico golobos.com
+San-Diego-State goaztecs.com
+San-Jose-State sjsuspartans.com
+UNLV unlvrebels.com
+Utah-State utahstateaggies.com
+# NEC
+Central-Connecticut ccsubluedevils.com
+FDU fduknights.com
+Le-Moyne lemoynedolphins.com 2024
+LIU liuathletics.com
+Mercyhurst hurstathletics.com 2025
+New-Haven newhavenchargers.com 2026
+Saint-Francis-PA sfuathletics.com
+Stonehill stonehillskyhawks.com 2023
+Wagner wagnerathletics.com
+# OVC
+Eastern-Illinois eiupanthers.com
+Lindenwood lindenwoodlions.com 2023
+Morehead-State msueagles.com
+SIUE siuecougars.com
+Southeast-Missouri gosoutheast.com
+Southern-Indiana gousieagles.com 2023
+Tennessee-State tsutigers.com
+Tennessee-Tech ttusports.com
+UT-Martin utmsports.com
+# Patriot
+Army goarmywestpoint.com
+Boston-University goterriers.com
+Bucknell bucknellbison.com
+Colgate colgateathletics.com
+Holy-Cross goholycross.com
+Lafayette goleopards.com
+Lehigh lehighsports.com
+# SoCon
+Chattanooga gomocs.com
+ETSU etsubucs.com
+Furman furmanpaladins.com
+Mercer mercerbears.com
+Samford samfordsports.com
+UNC-Greensboro uncgspartans.com
+Western-Carolina catamountsports.com
+# Southland
+East-Texas-A&M lionathletics.com 2023
+Houston-Christian hcuhuskies.com
+Incarnate-Word uiwcardinals.com
+Lamar lamarcardinals.com
+McNeese mcneesesports.com
+Nicholls geauxcolonels.com
+Northwestern-State nsudemons.com
+Southeastern-Louisiana lionsports.net
+Stephen-F-Austin sfajacks.com
+Texas-A&M-Corpus-Christi goislanders.com
+# SWAC
+Alabama-A&M aamusports.com
+Alabama-State bamastatesports.com
+Alcorn-State alcornsports.com
+Arkansas-Pine-Bluff uapblionsroar.com
+Bethune-Cookman bcuathletics.com
+Florida-A&M famuathletics.com
+Grambling-State gsutigers.com
+Jackson-State gojsutigers.com
+Mississippi-Valley-State mvsusports.com
+Prairie-View-A&M pvpanthers.com
+Southern gojagsports.com
+Texas-Southern tsusports.com
+# Summit
+Kansas-City kcroos.com
+North-Dakota fightinghawks.com
+North-Dakota-State gobison.com
+Omaha omavs.com
+South-Dakota goyotes.com
+South-Dakota-State gojacks.com
+St.-Thomas tommiesports.com 2022
+Western-Illinois goleathernecks.com
+# Sun Belt
+App-State appstatesports.com
+Coastal-Carolina goccusports.com
+Georgia-Southern gseagles.com
+Georgia-State georgiastatesports.com
+James-Madison jmusports.com
+Louisiana ragincajuns.com
+Louisiana-Monroe ulmwarhawks.com
+Marshall herdzone.com
+South-Alabama usajaguars.com
+Southern-Miss southernmiss.com
+Texas-State txst.com
+Troy troytrojans.com
+# WAC and WCC
+Abilene-Christian acusports.com
+California-Baptist cbulancers.com
+Loyola-Marymount lmulions.com
+Oregon-State osubeavers.com
+Pacific pacifictigers.com
+Saint-Mary's smcgaels.com
+San-Diego usdtoreros.com
+Santa-Clara santaclarabroncos.com
+Seattle goseattleu.com
+Tarleton-State tarletonsports.com
+UT-Arlington utamavs.com
+Utah-Tech utahtechtrailblazers.com
+Utah-Valley gouvu.com
+Wofford woffordterriers.com 2024
