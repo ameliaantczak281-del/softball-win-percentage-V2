@@ -17,7 +17,7 @@ A partial run exits with status 1 after writing the CSVs. Back up existing resul
 - `schools.txt` is a manually compiled directory. Hyphens encode spaces. Optional first and last seasons default to 2021 and 2026. Historical membership and shutdowns may affect coverage.
 - `records2026.csv` transcribes the [NCAA RPI table](https://www.ncaa.com/rankings/softball/d1/ncaa-womens-softball-rpi) through June 4, 2026, with school name mappings. This is a fixed snapshot. Division I and non-Division I wins and losses are added for the 2026 record check. Ties come from school records.
 
-## Methods and limitations
+## Methods and limitations on the scraper
 
 Use overall cumulative team totals including postseason games. The parser supports SIDEARM HTML, embedded season totals and WMT tables linked by schools. It compares games played to the game log, checks batting average and slugging against counts, and checks fielding percentage against the published rate. It compares the win-loss record to the school schedule when readable and to the 2026 NCAA snapshot where available. Discrepancies can arise from forfeits, missing game reports or incomplete archives. These checks cannot establish that every game was posted.
 
